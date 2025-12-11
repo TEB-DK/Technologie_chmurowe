@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Codespace hosted PAGE.</title>
+    <style>
+        :root{
+            --primary-color: #4caf86;
+            --secondary-color: #f4f4f4;
+            --tertiary-color: #e2c671;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: var(--secondary-color);
+        }
+        main{
+            display: flex;
+            flex: 1 1 0;
+            justify-content: space-evenly;
+        }
+        div{
+            margin: 5px 0;
+        }
+        code{
+            background-color: #eee;
+            padding: 4px 8px;
+            margin: 5px 0;
+            border-radius: 4px;
+        }
+        h2 {
+            color: #333;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+        table th{
+            background-color: var(--primary-color);
+            color: white;
+        }
+        table, th, td {
+            border: 1px solid #ccc;
+        }
+        th, td {
+            padding: 10px;
+            text-align: left;
+        }
+        form input {
+            display: block;
+            margin-bottom: 10px;
+            padding: 8px;
+            width: 300px;
+        }
+        form input:hover{
+            border: 2px solid var(--tertiary-color);
+        }
+        form button {
+            padding: 10px 15px;
+            background-color: var(--primary-color);
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        form input:focus {
+            border: 2px solid var(--primary-color);
+            outline: none;
+        }
+        form button:hover {
+            background-color: var(--tertiary-color);
+        }
+        footer {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 0.9em;
+            color: #666;
+        }
+        h3{
+            margin: 0 0 5px 0;
+            padding: 0;
+        }
+    </style>
+</head>
+<body>
+    <h2><svg width="64px" height="64px" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="none" stroke=""><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"><path fill="#4caf86" fill-rule="evenodd" d="M8 1C4.133 1 1 4.13 1 7.993c0 3.09 2.006 5.71 4.787 6.635.35.064.478-.152.478-.337 0-.166-.006-.606-.01-1.19-1.947.423-2.357-.937-2.357-.937-.319-.808-.778-1.023-.778-1.023-.635-.434.048-.425.048-.425.703.05 1.073.72 1.073.72.624 1.07 1.638.76 2.037.582.063-.452.244-.76.444-.935-1.554-.176-3.188-.776-3.188-3.456 0-.763.273-1.388.72-1.876-.072-.177-.312-.888.07-1.85 0 0 .586-.189 1.924.716A6.711 6.711 0 018 4.381c.595.003 1.194.08 1.753.236 1.336-.905 1.923-.717 1.923-.717.382.963.142 1.674.07 1.85.448.49.72 1.114.72 1.877 0 2.686-1.638 3.278-3.197 3.45.251.216.475.643.475 1.296 0 .934-.009 1.688-.009 1.918 0 .187.127.404.482.336A6.996 6.996 0 0015 7.993 6.997 6.997 0 008 1z" clip-rule="evenodd"></path></g></svg> THE page.</h2>
+    <hr>
+    <p>This is a simple HTML page hosted in a Codespace.</p>
+    <p>Enjoy your stay!</p>
+    <table>
+        <tr>
+            <th>Feature</th>
+            <th>Description</th>
+        </tr>
+        <tr>
+            <td>Hosting</td>
+            <td>Hosted in a Codespace environment. Using <code>http-server</code></td>
+        </tr>
+        <tr>
+            <td>Content</td>
+            <td>Simple HTML content with headings, paragraphs, and tables.</td>
+        </tr>
+        <tr>
+            <td>Purpose</td>
+            <td>Demonstration of a basic web page setup.</td>
+        </tr>
+    </table>
+    <main>
+
+        <section>
+            <h3>Quick: host this page with http-server</h3>
+            <ol>
+                <li>Open the Codespace terminal.</li>
+                <li>Install http-server (global) or use npx:
+                    <div><code>npm install -g http-server</code> or <code>npx http-server</code></div>
+                </li>
+                <li>From the project root, start the server on port 8080:
+                    <div><code>http-server</code></div>
+                </li>
+                <li>Expose/forward port 8080 in Codespaces (Ports view) or open on host:
+                    <div><code>$BROWSER http://localhost:8080</code></div>
+                </li>
+                <li>Stop the server with Ctrl+C. Change the folder or port with http-server options.</li>
+            </ol>
+            <p>Tip: serve a specific folder with <code>http-server ./public -p 8080</code>.</p>
+        </section>
+        <section>
+            <h3>Quick: host this page with PHP 🐘</h3>
+            <ol>
+                <li>Open the Codespace terminal.</li>
+                <li>Update repository:
+                    <div><code>sudo apt update</code></div>
+                </li>
+                <li>Install PHP:
+                    <div><code>sudo apt install -y php php-cli php-common php-mbstring php-xml php-mysql</code></div>
+                </li>
+                <li>Run PHP server from the project root on port 8000:
+                    <div><code>php -S 0.0.0.0:8000</code></div>
+                </li>
+                <li>Stop the server with Ctrl+C.</li>
+            </ol>
+        </section>
+        <form action="./pages/form.php" method="POST">
+            <h3>Registration Form</h3>
+            <input type="text"      name="name"         placeholder="Enter your name" required>
+            <input type="email"     name="email"        placeholder="Enter your email" required>
+            <input type="password"  name="password"     placeholder="Enter your password" required>
+            <input type="text" placeholder="Enter your address">
+            <input type="number" placeholder="Enter your age" required>
+            <input type="date" placeholder="Enter your birthdate" required>
+            <button>SEND</button>
+        </form>
+    </main>
+    <hr>
+    <footer>
+        <p>&copy; 2025 Codespace hosted PAGE.</p>
+    </footer>
+</body>
+</html>
